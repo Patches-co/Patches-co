@@ -1,40 +1,40 @@
-# Olá! Eu sou o Pacheco 👋
+# João Vitor Pacheco
 
-🎓 Estudante de **Engenharia da Computação na Universidade Federal de Mato Grosso do Sul (UFMS)**.
+**Computer Engineering Student @ UFMS**
 
-💻 Interessado em desenvolvimento de software, programação e tecnologia.
+Estudante de Engenharia da Computação na Universidade Federal de Mato Grosso do Sul (UFMS), com conhecimentos em desenvolvimento de software, programação e engenharia de sistemas.
 
-🔐 Tenho especial interesse na área de **Cibersegurança**, buscando constantemente expandir meus conhecimentos e desenvolver novas habilidades.
-
----
-
-### 🛠️ Tecnologias e ferramentas
-
-**Linguagens de programação**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Ferramentas e ambientes**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+Tenho interesse em **Desenvolvimento de Software** e **Cibersegurança**, buscando aprimorar minhas habilidades por meio de projetos práticos e aprendizado contínuo.
 
 ---
 
-### 📊 Estatísticas do GitHub
+### Tech Stack
 
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=patches-co&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patches-co&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-181818?style=flat-square&logo=openjdk&logoColor=ED8B00)
+![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=3776AB)
+![C](https://img.shields.io/badge/C-181818?style=flat-square&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C++-181818?style=flat-square&logo=cplusplus&logoColor=00599C)
+![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Assembly](https://img.shields.io/badge/Assembly-181818?style=flat-square)
+
+**Tools & Technologies**
+
+![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-181818?style=flat-square&logo=linux&logoColor=FCC624)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=flat-square&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=4479A1)
+
+**Concepts**
+
+`Object-Oriented Programming` · `SOLID` · `Clean Code` · `Design Patterns` · `UML` · `Computer Networks`
 
 ---
 
-### 📫 Contato
+### Contact
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jvvpacheco@gmail.com)
+[![Gmail](https://img.shields.io/badge/Email-181818?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:jvvpacheco@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-181818?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/jvvpacheco)
+
