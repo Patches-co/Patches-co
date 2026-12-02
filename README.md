@@ -1,42 +1,40 @@
-<!--<img align='right' src="https://github-readme-stats.vercel.app/api?username=patches-co&show_icons=true&title_color=783c00&text_color=af552e&icon_color=783c00&bg_color=f8efd4&cache_seconds=2300" alt="ilustração do status do github">-->
-<img align='right' src="https://github-readme-stats.vercel.app/api?username=patches-co&show_icons=true&theme=github_dark" alt="ilustração do status do github">
+# Olá! Eu sou o Pacheco 👋
 
-### Olá, meu nome é Pacheco! 👋
+🎓 Estudante de **Engenharia da Computação na Universidade Federal de Mato Grosso do Sul (UFMS)**.
 
-<img src="https://img.shields.io/static/v1?label=Overview&message=Patches-co&color=blue&style=for-the-badge&logo=GitHub" alt="Static GitHub">
+💻 Interessado em desenvolvimento de software, programação e tecnologia.
 
-<p>🎓 Sou estudante de Engenharia da Computação na UFMS;<br/>🧠 Possuo um grande interesse nas área de Cibersegurança.</p>
+🔐 Tenho especial interesse na área de **Cibersegurança**, buscando constantemente expandir meus conhecimentos e desenvolver novas habilidades.
 
-### Algumas Linguagens e Ferramentas que uso:
+---
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=patches-co&layout=compact&theme=github_dark)
+### 🛠️ Tecnologias e ferramentas
 
+**Linguagens de programação**
 
-### Entre em contato!
-<p align="left">
-  <a href="#" title="Gmail">
-  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=jvvpacheco@gmail.com" alt="Gmail"/></a>
-  <a href="#" title="LinkedIn">
-  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" alt="LinkedIn"/></a>
-  <a href="#" title="WhatsApp">
-  <img src="https://img.shields.io/badge/-WhatsApp-25d366?style=flat-square&labelColor=25d366&logo=whatsapp&logoColor=white&link=API-DO-SEU-WHATSAPP" alt="WhatsApp"/></a>
-  <a href="#" title="Facebook">
-  <img src="https://img.shields.io/badge/-Facebook-3b5998?style=flat-square&labelColor=3b5998&logo=facebook&logoColor=white&link=LINK-DO-SEU-FACEBOOK" alt="Facebook"/></a>
-  <a href="#" title="Instagram">
-  <img src="https://img.shields.io/badge/-Instagram-DF0174?style=flat-square&labelColor=DF0174&logo=instagram&logoColor=white&link=LINK-DO-SEU-INSTAGRAM" alt="Instagram"/></a>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Ferramentas e ambientes**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+### 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=patches-co&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patches-co&layout=compact&theme=github_dark&hide_border=true"/>
 </p>
 
-<!--
-**Patches-co/Patches-co** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 📫 Contato
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jvvpacheco@gmail.com)
